@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Portofolio-ikhlas</title>
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <!-- Optional icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top nav-glass">
+      <div class="container">
+        <a class="navbar-brand fw-bold text-red" href="#">Ikhlas arifin</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navMenu">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="#about">Tentang</a></li>
+            <li class="nav-item"><a class="nav-link" href="#projects">Proyek</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contact">Kontak</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>    Start-Process "d:\codingan ikhlas\codingan.html"
+
+    <!-- Hero -->
+    <header class="hero d-flex align-items-center" id="home">
+      <div class="container text-center text-white">
+        <h1 class="display-5 fw-bold mb-3 reveal">
+          Halo, saya <span class="text-red">ikhlas arifin</span>
+        </h1>
+        <p class="lead mb-4 subtitle reveal">Saya adalah seseorang tentara dan saya adallah anak ke 4 dari 4 sodara.</p>
+        <div class="typing-box reveal">
+          <span id="typing" class="text-white"></span><span class="cursor">|</span>
+        </div>
+        <div class="mt-4 reveal">
+          <a class="btn btn-outline-light me-2" href="#projects">Lihat Proyek</a>
+          <a class="btn btn-danger" href="#contact">Hubungi Saya</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="mt-5">
+      <section id="about" class="py-5 container">
+        <div class="row align-items-center">
+          <div class="col-md-5 mb-4 reveal">
+            <div class="card card-glass py-4 px-3">
+              <img src="https://via.placeholder.com/400x300?text=Foto+Anda" class="img-fluid rounded mb-3" alt="Foto Anda">
+              <h3 class="fw-semibold text-white">Nama Anda</h3>
+              <p class="mb-0 text-muted">Web Developer | UI/UX Enthusiast</p>
+            </div>
+          </div>
+          <div class="col-md-7 reveal">
+            <h2 class="text-white">Tentang Saya</h2>
+            <p class="text-white-70 lead">Saya berfokus pada pembuatan aplikasi web modern menggunakan HTML, CSS, JavaScript, dan framework populer. Saya suka membuat antarmuka yang bersih, aksesibel, dan cepat.</p>
+            <ul class="list-unstyled text-white-70">
+              <li><i class="fa fa-check text-red me-2"></i> Frontend (HTML, CSS, Bootstrap, JS)</li>
+              <li><i class="fa fa-check text-red me-2"></i> Interaksi & Animasi</li>
+              <li><i class="fa fa-check text-red me-2"></i> Responsive & Mobile-first</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="py-5 bg-dark">
+        <div class="container">
+          <h2 class="text-white reveal">Proyek Terpilih</h2>
+          <div class="row g-4 mt-3">
+            <div class="col-md-4 reveal">
+              <div class="card card-glass project-card h-100">
+                <img src="https://via.placeholder.com/600x350?text=Proyek+1" class="card-img-top" alt="...">
+                <div class="card-body text-white">
+                  <h5 class="card-title text-red">Proyek Satu</h5>
+                  <p class="card-text text-white-70">Deskripsi singkat proyek, teknologi yang digunakan, dan peran Anda.</p>
+                  <a href="#" class="stretched-link text-decoration-none text-white">Lihat detail</a>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4 reveal">
+              <div class="card card-glass project-card h-100">
+                <img src="https://via.placeholder.com/600x350?text=Proyek+2" class="card-img-top" alt="...">
+                <div class="card-body text-white">
+                  <h5 class="card-title text-red">Proyek Dua</h5>
+                  <p class="card-text text-white-70">Deskripsi singkat proyek lain yang menarik.</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4 reveal">
+              <div class="card card-glass project-card h-100">
+                <img src="https://via.placeholder.com/600x350?text=Proyek+3" class="card-img-top" alt="...">
+                <div class="card-body text-white">
+                  <h5 class="card-title text-red">Proyek Tiga</h5>
+                  <p class="card-text text-white-70">Contoh proyek dengan fokus performa dan aksesibilitas.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="py-5 container">
+        <h2 class="text-white reveal">Kontak</h2>
+        <div class="row mt-3">
+          <div class="col-md-6 reveal">
+            <form id="contactForm" class="card card-glass p-4">
+              <div class="mb-3">
+                <label class="form-label text-white">Nama</label>
+                <input type="text" class="form-control bg-transparent text-white" placeholder="Nama Anda" required>
+              </div>
+              <div class="mb-3">
+                <label class="form-label text-white">Email</label>
+                <input type="email" class="form-control bg-transparent text-white" placeholder="email@contoh.com" required>
+              </div>
+              <div class="mb-3">
+                <label class="form-label text-white">Pesan</label>
+                <textarea class="form-control bg-transparent text-white" rows="4" required></textarea>
+              </div>
+              <button class="btn btn-danger" type="submit">Kirim</button>
+            </form>
+          </div>
+          <div class="col-md-6 reveal">
+            <div class="p-4 text-white-70">
+              <h5>Informasi</h5>
+              <p class="mb-1"><i class="fa fa-envelope me-2 text-red"></i> email@domain.com</p>
+              <p class="mb-1"><i class="fa fa-phone me-2 text-red"></i> +62 812-3456-7890</p>
+              <p class="mb-0"><i class="fa fa-map-marker-alt me-2 text-red"></i> Kota, Negara</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="py-4 text-center text-white-60">
+      <div class="container">
+        <small>&copy; <span id="year"></span> Nama Anda. All rights reserved.</small>
+      </div>
+    </footer>
+
+    <!-- Bootstrap JS bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="js/main.js"></script>
+  </body>
+</html>
